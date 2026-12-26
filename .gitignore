@@ -1,0 +1,5 @@
+bin/
+deps/
+lib/
+*.log
+status.txt

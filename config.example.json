@@ -1,0 +1,56 @@
+{
+  "PollIntervalMs": 1000,
+  "HysteresisC": 2,
+  "RampUpPerSec": 15,
+  "RampDownPerSec": 3,
+  "EmergencyHotspotC": 98,
+  "EmergencyVramC": 96,
+  "Fans": [
+    {
+      "Name": "SYS_FAN1",
+      "Enabled": true,
+      "ControlId": "/lpc/it8696e/0/control/1",
+      "RpmId": "/lpc/it8696e/0/fan/1",
+      "MinPwm": 20,
+      "MaxPwm": 100,
+      "HotspotCurve": [
+        { "Temp": 45, "Pwm": 20 },
+        { "Temp": 60, "Pwm": 30 },
+        { "Temp": 72, "Pwm": 45 },
+        { "Temp": 82, "Pwm": 65 },
+        { "Temp": 90, "Pwm": 85 },
+        { "Temp": 95, "Pwm": 100 }
+      ],
+      "VramCurve": [
+        { "Temp": 55, "Pwm": 20 },
+        { "Temp": 70, "Pwm": 35 },
+        { "Temp": 80, "Pwm": 55 },
+        { "Temp": 88, "Pwm": 80 },
+        { "Temp": 94, "Pwm": 100 }
+      ]
+    },
+    {
+      "Name": "SYS_FAN2",
+      "Enabled": true,
+      "ControlId": "/lpc/it8696e/0/control/2",
+      "RpmId": "/lpc/it8696e/0/fan/2",
+      "MinPwm": 20,
+      "MaxPwm": 100,
+      "HotspotCurve": [
+        { "Temp": 45, "Pwm": 20 },
+        { "Temp": 60, "Pwm": 30 },
+        { "Temp": 72, "Pwm": 45 },
+        { "Temp": 82, "Pwm": 65 },
+        { "Temp": 90, "Pwm": 85 },
+        { "Temp": 95, "Pwm": 100 }
+      ],
+      "VramCurve": [
+        { "Temp": 55, "Pwm": 20 },
+        { "Temp": 70, "Pwm": 35 },
+        { "Temp": 80, "Pwm": 55 },
+        { "Temp": 88, "Pwm": 80 },
+        { "Temp": 94, "Pwm": 100 }
+      ]
+    }
+  ]
+}
